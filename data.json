@@ -1,0 +1,200 @@
+{
+  "universitas": "Universitas Negeri Surabaya",
+  "singkatan": "UNESA",
+  "fakultas": [
+    {
+      "nama": "Fakultas Ilmu Pendidikan",
+      "kode": "FIP",
+      "x": 150,
+      "y": 100,
+      "program_studi": [
+        "Bimbingan dan Konseling",
+        "Teknologi Pendidikan",
+        "Pendidikan Luar Sekolah",
+        "Pendidikan Luar Biasa",
+        "Pendidikan Guru Sekolah Dasar",
+        "Pendidikan Guru PAUD",
+        "Manajemen Pendidikan"
+      ]
+    },
+    {
+      "nama": "Fakultas Bahasa dan Seni",
+      "kode": "FBS",
+      "x": 400,
+      "y": 120,
+      "program_studi": [
+        "Sastra Indonesia",
+        "Sastra Inggris",
+        "Sastra Jerman",
+        "Pendidikan Bahasa Indonesia",
+        "Pendidikan Bahasa Inggris",
+        "Pendidikan Bahasa Jerman",
+        "Pendidikan Bahasa Jepang",
+        "Pendidikan Bahasa Mandarin",
+        "Pendidikan Bahasa Jawa",
+        "Seni Musik",
+        "Seni Rupa",
+        "Pendidikan Seni Rupa",
+        "Pendidikan Sendratasik",
+        "Desain Komunikasi Visual",
+        "Film dan Animasi"
+      ]
+    },
+    {
+      "nama": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "kode": "FMIPA",
+      "x": 650,
+      "y": 150,
+      "program_studi": [
+        "Matematika",
+        "Fisika",
+        "Kimia",
+        "Biologi",
+        "Sains Data",
+        "Sains Aktuaria",
+        "Kecerdasan Artifisial",
+        "Pendidikan Matematika",
+        "Pendidikan Fisika",
+        "Pendidikan Kimia",
+        "Pendidikan Biologi",
+        "Pendidikan IPA"
+      ]
+    },
+    {
+      "nama": "Fakultas Teknik",
+      "kode": "FT",
+      "x": 200,
+      "y": 300,
+      "program_studi": [
+        "Teknik Informatika",
+        "Sistem Informasi",
+        "Teknik Sipil",
+        "Teknik Mesin",
+        "Teknik Elektro",
+        "Perencanaan Wilayah dan Kota",
+        "Pariwisata",
+        "Pendidikan Teknik Informatika",
+        "Pendidikan Teknik Elektro",
+        "Pendidikan Teknik Mesin",
+        "Pendidikan Teknik Bangunan",
+        "Pendidikan Tata Boga",
+        "Pendidikan Tata Busana",
+        "Pendidikan Tata Rias"
+      ]
+    },
+    {
+      "nama": "Fakultas Ilmu Sosial dan Ilmu Politik",
+      "kode": "FISIPOL",
+      "x": 500,
+      "y": 280,
+      "program_studi": [
+        "Ilmu Komunikasi",
+        "Ilmu Administrasi Negara",
+        "Ilmu Politik",
+        "Hubungan Internasional",
+        "Sosiologi",
+        "Pendidikan Pancasila dan Kewarganegaraan",
+        "Pendidikan Geografi",
+        "Pendidikan Sejarah",
+        "Pendidikan IPS"
+      ]
+    },
+    {
+      "nama": "Fakultas Ekonomika dan Bisnis",
+      "kode": "FEB",
+      "x": 300,
+      "y": 450,
+      "program_studi": [
+        "Manajemen",
+        "Akuntansi",
+        "Ekonomi",
+        "Ekonomi Islam",
+        "Bisnis Digital",
+        "Pendidikan Ekonomi",
+        "Pendidikan Akuntansi",
+        "Pendidikan Administrasi Perkantoran",
+        "Pendidikan Bisnis"
+      ]
+    },
+    {
+      "nama": "Fakultas Ilmu Keolahragaan dan Kesehatan",
+      "kode": "FIKK",
+      "x": 600,
+      "y": 400,
+      "program_studi": [
+        "Ilmu Keolahragaan",
+        "Gizi",
+        "Manajemen Olahraga",
+        "Pendidikan Jasmani Kesehatan dan Rekreasi",
+        "Pendidikan Kepelatihan Olahraga",
+        "Masase"
+      ]
+    },
+    {
+      "nama": "Fakultas Psikologi",
+      "kode": "FPSI",
+      "x": 150,
+      "y": 550,
+      "program_studi": [
+        "Psikologi"
+      ]
+    },
+    {
+      "nama": "Fakultas Hukum",
+      "kode": "FH",
+      "x": 400,
+      "y": 550,
+      "program_studi": [
+        "Ilmu Hukum"
+      ]
+    },
+    {
+      "nama": "Fakultas Kedokteran",
+      "kode": "FK",
+      "x": 650,
+      "y": 500,
+      "program_studi": [
+        "Kedokteran",
+        "Keperawatan",
+        "Kebidanan",
+        "Fisioterapi"
+      ]
+    },
+    {
+      "nama": "Fakultas Ketahanan Pangan",
+      "kode": "FKP",
+      "x": 100,
+      "y": 250,
+      "program_studi": [
+        "Agribisnis Digital",
+        "Akuakultur",
+        "Biosains Hewan",
+        "Teknologi Pangan dan Hasil Pertanian",
+        "Bioteknologi"
+      ]
+    },
+    {
+      "nama": "Fakultas Vokasi",
+      "kode": "FV",
+      "jenjang": "D4",
+      "x": 700,
+      "y": 350,
+      "program_studi": [
+        "Manajemen Informatika",
+        "Teknik Sipil",
+        "Teknik Mesin",
+        "Teknik Listrik",
+        "Desain Grafis",
+        "Administrasi Negara",
+        "Tata Boga",
+        "Tata Busana",
+        "Teknologi Rekayasa Otomotif",
+        "Produksi Media",
+        "Transportasi",
+        "Analisis Performa Olahraga"
+      ]
+    }
+  ],
+  "player_start": [400, 300],
+  "window_size": [800, 600]
+}

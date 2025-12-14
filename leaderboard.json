@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Player",
+    "score": 100,
+    "level": "Hard",
+    "date": "2025-12-14 18:01:34"
+  },
+  {
+    "name": "Player",
+    "score": 100,
+    "level": "Easy",
+    "date": "2025-12-14 18:33:38"
+  },
+  {
+    "name": "Player",
+    "score": 80,
+    "level": "Hard",
+    "date": "2025-12-14 02:58:42"
+  },
+  {
+    "name": "Player",
+    "score": 80,
+    "level": "Easy",
+    "date": "2025-12-14 18:00:38"
+  },
+  {
+    "name": "Player",
+    "score": 80,
+    "level": "Easy",
+    "date": "2025-12-14 18:06:42"
+  },
+  {
+    "name": "Player",
+    "score": 70,
+    "level": "Easy",
+    "date": "2025-12-14 02:57:34"
+  },
+  {
+    "name": "Player",
+    "score": 70,
+    "level": "Easy",
+    "date": "2025-12-14 03:32:43"
+  },
+  {
+    "name": "Player",
+    "score": 65,
+    "level": "Easy",
+    "date": "2025-12-14 03:35:14"
+  },
+  {
+    "name": "Player",
+    "score": 65,
+    "level": "Easy",
+    "date": "2025-12-14 17:48:12"
+  },
+  {
+    "name": "Player",
+    "score": 65,
+    "level": "Easy",
+    "date": "2025-12-14 22:42:50"
+  }
+]
